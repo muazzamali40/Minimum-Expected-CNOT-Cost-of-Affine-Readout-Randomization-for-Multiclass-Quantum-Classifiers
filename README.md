@@ -1,1 +1,0 @@
-# Minimum-Expected-CNOT-Cost-of-Affine-Readout-Randomization-for-Multiclass-Quantum-Classifiers
